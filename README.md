@@ -21,7 +21,8 @@
 ## 下载与安装
 
 - **安装包**：在 [Releases](https://github.com/zxz9473/WitBili-OH-Mod/releases/latest) 下载
-  `WitBili-OH-1.1.18-signed.hap`（也可下载完整压缩包 `WitBili-OH-1.1.18-源码与安装包.zip`）。
+  `WitBili-OH-1.1.18-signed.hap`（也可下载完整压缩包 `WitBili-OH-1.1.18-source-and-installer.zip`，
+  内容即源码 + 已签名 HAP + `安装说明.md` + `改进说明.md`；Release 附件名只能用英文，故用此名）。
 - **签名**：发布证书 + 发布 Profile（Release），**不绑定设备 UDID**，任何兼容的 HarmonyOS 手表都可以安装，
   不需要向作者报备 UDID，也不需要你自己的华为开发者账号。
 - **适用设备**：HarmonyOS 6.0.2（API 22）及以上的华为鸿蒙手表（`deviceTypes: wearable`）。
